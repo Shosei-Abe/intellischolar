@@ -2,5 +2,7 @@ openai
 streamlit
 fpdf
 pydub
-whisper
+openai-whisper
 torch
+python-dotenv
+jiwer
